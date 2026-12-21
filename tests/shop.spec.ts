@@ -85,7 +85,7 @@ async function verify(p:Page,id:string){
 test('T01 Вход показывает ФИО и группу, выход возвращает форму',async({page,api})=>{
  await login(page);
  await test.step('Заголовок каталога',async()=>{
-  await expect(page.getByRole('heading',{level:2})).toHaveText('Каталог');
+  await expect(page.getByRole('heading',{level:2})).toHaveText('Учебная ошибка');
  });
  await logout(page);
 });
